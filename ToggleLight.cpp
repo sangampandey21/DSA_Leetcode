@@ -9,7 +9,7 @@ public:
         for (int i = 1; i <= 100; ++i) {
             if (on[i]) {
                 ans.push_back(i);
-            }
+         }
         }
         return ans;
     }
