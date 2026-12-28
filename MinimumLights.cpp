@@ -12,8 +12,7 @@ public:
             }
         }
         ++diff[n];
-
-    int isLit = 0, len = 0;
+ int isLit = 0, len = 0;
         int ans = 0;
         for (int i = 0; i <= n; ++i) {
             isLit += diff[i];
