@@ -16,8 +16,7 @@ public:
         int ans = 0;
         for (int i = 0; i <= n; ++i) {
             isLit += diff[i];
-
-            if (isLit > 0) {
+  if (isLit > 0) {
                 ans += (len + 2) / 3;
                 len = 0;
             } else {
