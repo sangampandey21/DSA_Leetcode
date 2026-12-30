@@ -9,7 +9,7 @@ public:
             string currentString = arr[i];
             bool isDistinct = true;
 
-            // Check if the current string is distinct
+        
             for (int j = 0; j < n; j++) {
                 if (j == i) continue;  // Skip comparing with itself
                 if (arr[j] == currentString) {
