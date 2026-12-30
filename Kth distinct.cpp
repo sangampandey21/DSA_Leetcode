@@ -22,8 +22,6 @@ public:
                 distinctStrings.push_back(currentString);
             }
         }
-
-        // Check if there are enough distinct strings
         if (distinctStrings.size() < k) {
             return "";
         }
