@@ -11,7 +11,7 @@ public:
 
         
             for (int j = 0; j < n; j++) {
-                if (j == i) continue;  // Skip comparing with itself
+                if (j == i) continue; 
                 if (arr[j] == currentString) {
                     isDistinct = false;
                     break;
