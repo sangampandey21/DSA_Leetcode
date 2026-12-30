@@ -18,7 +18,6 @@ public:
                 }
             }
 
-            // If the string is distinct, add it to the vector
             if (isDistinct) {
                 distinctStrings.push_back(currentString);
             }
