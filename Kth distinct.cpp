@@ -4,7 +4,7 @@ public:
         int n = arr.size();
         vector<string> distinctStrings;
 
-        // Iterate through each string in the array
+    
         for (int i = 0; i < n; i++) {
             string currentString = arr[i];
             bool isDistinct = true;
